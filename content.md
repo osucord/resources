@@ -14,6 +14,7 @@ This list is also available online at: https://resources.osucord.moe/
 ---
 ### Tablets
 - [OpenTabletDriver](https://opentabletdriver.net/) - Open-source tablet driver
+- <@&1487853596371320892> [USB osu! Touch Controller](https://github.com/soggyfrie/usb-osu-touch-controller) - Use an Android phone's touchscreen as a USB two-key keyboard (first finger = key 1, second finger = key 2) for osu! and other rhythm games
 - **Kuuube's Tablet Sheets and Guides**
   - [Kuuube's Tablet Buying Guide](https://docs.google.com/spreadsheets/d/1DYVfiSpQqdpa4sWWYUALPmliOIuGyKog7B7LJJdmlhE/edit)
   - [Kuuube's Wacom Tablet Mastersheet](https://docs.google.com/spreadsheets/d/125LNzGmidy1gagwYUt12tRhrNdrWFHhWon7kxWY7iWU/edit)
